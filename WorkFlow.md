@@ -1,1 +1,1 @@
-![Flow проекта](https://user-images.githubusercontent.com/74101177/158028885-8fd4132a-d2b7-4fc9-9649-313c0fc22a8c.jpg)
+![Workflow](https://user-images.githubusercontent.com/74101177/158169961-c315ca9c-ca1a-43a1-a0db-d71d379cf303.png)
